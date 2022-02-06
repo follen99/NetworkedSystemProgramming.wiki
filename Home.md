@@ -34,6 +34,6 @@
 - [1.22 - Lezione 22: Problemi dell'RDT - gestione dei duplicati - NAKfree protocol - differenze da RDT1 a 3 sul quaderno - RDT3 canali con errori e perdite - esempio pratico - esempio con pipelining](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.22---Lezione-22)
 - [1.23 - Lezione 23: RDT3.0 continuo - GoBackN sender/receiver - TCP - Header TCP - ACKs in TCP - MSS - Segmenti in TCP - checksum -  numeri di sequenza e di ACK -  timeout TCP - Controllo del flusso in TCP - Eccesso di piccoli pacchetti - algoritmo di nagle e clarck - gestione della connessione TCP - 3 way handshake](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.23---Lezione-23)
 - [1.24 - Lezione 24: attivazione della connessione con automi - chiusura della connessione - 4 way handshake - chiusura parziale della connessione - ritrasmissione veloce - controllo della congestione](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.25---Lezione-24)
-- 1.25 - Lezione 25: 
-- 1.26 - Lezione 26: 
+- [1.25 - Lezione 25: Handshake con wireshark - cause delle congestioni (da vedere meglio) - TCP slow start - Livello di rete - data plane e control plane - approccio SDN - sottoreti e maschere](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.25---Lezione-25)
+- [1.26 - Lezione 26: indirizzamento IPv4 - Classi - Broadcast limitato - broadcast diretto - indirizzi di loopback - IP forwarding - routing table - problemi dell'addressing basato su classi - notazione CIDR - Supernetting - maschere e semplificazione indirizzi IP](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.26---Lezione-26)
 
