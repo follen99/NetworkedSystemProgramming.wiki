@@ -17,17 +17,17 @@
 - [1.05 - Lezione 5: paradigma client/server con socket - datagram oriented - implementazione in C](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.05---Lezione-5)  
 - [1.06 - Lezione 6: Esercitazione client/server - Cattura pacchetti con wireshark - modello orientati ai flussi: stream - implementazioni C](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.06---Lezione-6)
 - [1.07 - Lezione 7: Esercitazione esercizi 1.x - Cattura pacchetti wireshark](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.07---Lezione-7)
-- 1.08 - Lezione 8: 
-- 1.09 - Lezione 9: 
-- 1.10 - Lezione 10: 
-- 1.11 - Lezione 11: 
-- 1.12 - Lezione 12: 
-- 1.13 - Lezione 13: 
-- 1.14 - Lezione 14: 
-- 1.15 - Lezione 15: 
-- 1.16 - Lezione 16: 
-- 1.17 - Lezione 17: 
-- 1.18 - Lezione 18: 
+- [1.08 - Lezione 8: Esercitazione 1.5 - Esercitazione esercizi 2.x - Peer To Peer - Primo approccio al codice](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.08---Lezione-8)
+- [1.09 - Lezione 9: Esercitazione esercizio 3 - Funzione select() in C - select nel TCP](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.09---Lezione-9)
+- [1.10 - Lezione 10: Funzione select() continuo - Demultiplexing singolo - Utilizzo pratico select() - Programmazione socket java - connessione orientate ai datagram](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.10---Lezione-10) 
+- [1.11 - Lezione 11: Esercitazione esercizio 3.2 - Socket orientate ai flussi java - codice - Esercizi 4.x](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.11---Lezione-11)
+- [1.12 - Lezione 12: Continuo esercizi 4.x - Programmazione concorrente - astrazioni per la concorrenza - Parallelismo - programmazione concorrente java - classe thread - ciclo di vita di un thread](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.12---Lezione-12)
+- [1.13 - Lezione 13: Terminazione di un thread - Daemon thread - scheduling - Gruppi thread - progettazione delle classi per la concorrenza - problemi e soluzioni - locking ed esclusione - blocchi sincronizzati - coordinazione dei thread](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.13---Lezione-13) 
+- [1.14 - Lezione 14: Coordinazione e sincronizzazione - metodi synchronized - Esercitazione esercizi 4.x e 5.x](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.14---Lezione-14)
+- [1.15 - Lezione 15: Esercizi 6.x](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.15---Lezione-15)
+- [1.16 - Lezione 16: Esercizio 6.3 - DNS - TLD - PQDN - Rappresentazioni dei server DNS - Domini e zone - Resolvers in C e Java](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.16---Lezione-16)
+- [1.17 - Lezione 17: Name space e name servers - Query DNS - Protocollo DNS - Richieste e risposte DNS - Test pratico con dig - WWW e HTTP - Richieste HTTP](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.17---Lezione-17) 
+- [1.18 - Lezione 18: Metodi HTTP nello specifico - messaggi di risposta HTTP - Test pratico con Telnet - Autenticazione - Gestione della sessione](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.18---Lezione-18) 
 - 1.19 - Lezione 19: 
 - 1.20 - Lezione 20: 
 - 1.21 - Lezione 21: 
