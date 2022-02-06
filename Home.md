@@ -28,12 +28,12 @@
 - [1.16 - Lezione 16: Esercizio 6.3 - DNS - TLD - PQDN - Rappresentazioni dei server DNS - Domini e zone - Resolvers in C e Java](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.16---Lezione-16)
 - [1.17 - Lezione 17: Name space e name servers - Query DNS - Protocollo DNS - Richieste e risposte DNS - Test pratico con dig - WWW e HTTP - Richieste HTTP](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.17---Lezione-17) 
 - [1.18 - Lezione 18: Metodi HTTP nello specifico - messaggi di risposta HTTP - Test pratico con Telnet - Autenticazione - Gestione della sessione](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.18---Lezione-18) 
-- 1.19 - Lezione 19: 
-- 1.20 - Lezione 20: 
-- 1.21 - Lezione 21: 
-- 1.22 - Lezione 22: 
-- 1.23 - Lezione 23: 
-- 1.24 - Lezione 24: 
+- [1.19 - Lezione 19: Richieste HTTP nella pratica - costruzione di un web server java - Migliorare le performance HTTP - pipelining - caching - inconsistenza della cache](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.19---Lezione-19) 
+- [1.20 - Lezione 20: Diverse implementazioni di web server esercitazione - problemi dell'HTTP/1.1 - evoluzione di HTTP - differene tra HTTP/1.1 e HTTP/2 - server push](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.20---Lezione-20)
+- [1.21 - Lezione 21: Layer di trasporto - RDT trasferimento affidabile - ACK e NAK](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.21---Lezione-21)
+- [1.22 - Lezione 22: Problemi dell'RDT - gestione dei duplicati - NAKfree protocol - differenze da RDT1 a 3 sul quaderno - RDT3 canali con errori e perdite - esempio pratico - esempio con pipelining](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.22---Lezione-22)
+- [1.23 - Lezione 23: RDT3.0 continuo - GoBackN sender/receiver - TCP - Header TCP - ACKs in TCP - MSS - Segmenti in TCP - checksum -  numeri di sequenza e di ACK -  timeout TCP - Controllo del flusso in TCP - Eccesso di piccoli pacchetti - algoritmo di nagle e clarck - gestione della connessione TCP - 3 way handshake](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.23---Lezione-23)
+- [1.24 - Lezione 24: attivazione della connessione con automi - chiusura della connessione - 4 way handshake - chiusura parziale della connessione - ritrasmissione veloce - controllo della congestione](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.25---Lezione-24)
 - 1.25 - Lezione 25: 
 - 1.26 - Lezione 26: 
 
