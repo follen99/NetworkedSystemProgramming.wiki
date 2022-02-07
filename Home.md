@@ -1,10 +1,10 @@
 # Programmazione Sistemi in Rete
-## Organizzazione Wiki
-
 ## 0.x Introduzione
 
-- 0.01 - Programma del corso
-- 0.02 - Testi utilizzati
+- 0.01 - [Programma del corso](https://github.com/follen99/NetworkedSystemProgramming/wiki/0.01---Programma-del-corso)
+- 0.02 - [Testi utilizzati](https://github.com/follen99/NetworkedSystemProgramming/wiki/0.02---Testi-utilizzati)
+- 0.03 - [Esercitazioni](https://github.com/follen99/NetworkedSystemProgramming/wiki/0.03---Esercitazioni)
+- 0.04 - [Pattern utilizzati](https://github.com/follen99/NetworkedSystemProgramming/wiki/0.04---Pattern-Utilizzati)
 
 
 
