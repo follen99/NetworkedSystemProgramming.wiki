@@ -74,17 +74,17 @@
 
 - [1.32- Lezione 32: Gestione delle sessioni - Cookie - HttpSession - Esercizi 9.x](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.32---Lezione-32)
 
-- 1.33- Lezione 33: 
+- [1.33- Lezione 33: Esercizio 9.3 - 9.4 - Paradigma REST - Vincoli architetturali REST - RESTFUL service - Come realizzare un servizio RESTFUL](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.33---Lezione-33)
 
-- 1.34- Lezione 34: 
+- [1.34- Lezione 34: Annotazioni - Codici di stato HTTP - Esercizi 10.x](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.34---Lezione-34) 
 
-- 1.35- Lezione 35: 
+- [1.35- Lezione 35: Esercizio 10.3 - Final work](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.35---Lezione-35)
 
-- 1.36- Lezione 36: 
+- [1.36- Lezione 36: Introduzione HTML - Introduzione JS - Eventi - XMLHttpRequest](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.36---Lezione-36)
 
-- 1.37- Lezione 37: 
+- [1.37- Lezione 37: WebSocket - Esempio](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.37---Lezione-37)
 
-- 1.38- Lezione 38: 
+- [1.38- Lezione 38: HTTP e IoT - CoAP - MQTT - QoS - Esercitazione](https://github.com/follen99/NetworkedSystemProgramming/wiki/1.38---Lezione-38)
 
   
 
