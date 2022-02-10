@@ -98,3 +98,4 @@
 In questa sezione vengono riportate della **pillole**, ovvero dei concetti _oversimplified_, che ci permettono di capire un concetto abbastanza grande, in poche parole.
 
 - [3.01 - Congestioni](https://github.com/follen99/NetworkedSystemProgramming/wiki/3.01---Pillola:-Congestione)
+- [3.02 - WebSocket](https://github.com/follen99/NetworkedSystemProgramming/wiki/3.02---Pillola---WebSocket)
