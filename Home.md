@@ -92,3 +92,9 @@
 
 - [2.01 - Applicazione IoT](https://github.com/follen99/NetworkedSystemProgramming/wiki/2.01---Applicazione-IoT)
 - [2.02 - Repo WeatherStation](https://github.com/follen99/NetworkedSystemProgramming/wiki/2.02---WeatherStation)
+
+## 3.x Pillole
+
+In questa sezione vengono riportate della **pillole**, ovvero dei concetti _oversimplified_, che ci permettono di capire un concetto abbastanza grande, in poche parole.
+
+- [3.01 - Congestioni](https://github.com/follen99/NetworkedSystemProgramming/wiki/3.01---Pillola:-Congestione)
